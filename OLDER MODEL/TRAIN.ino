@@ -1,12 +1,13 @@
 // Duplo Train Remote - older sets (10874/10875, system type 0x20).
 // Driver version 2 (2026-12-22): timed connect setup sequence.
-//
+
 // Graduated from prototype 2026-12-20 after field-testing with
 // the kids. This sketch is the older-generation remote: plain
 // connect (no bonding), motor port 0, speaker 1, light 17,
 // voltage 20. The newer 10427 (system type 0x21, bonding) gets
 // its own subset split from this code once scanned.
-//
+
+
 // What it does: scans for a LEGO hub advertising system type 0x20,
 // connects, and shows a 3x2 whack-proof grid (Martin's layout,
 // 2026-12-20), colours mirroring the action bricks:
@@ -16,7 +17,7 @@
 // Kids drive STOP -> choose direction and never used the green
 // reverse shortcut (field test 2026-12-20), so it became the
 // blue refuel brick, completing the action-brick set.
-// The left column is one throttle ladder (Martin, 2026-12-20):
+// The left column is one throttle ladder 
 // -40 / 0 / 35 / 45 / 55 (Martin, 2026-12-20). Up steps one rung,
 // down one rung down; ends do nothing. 400 ms lockout, STOP
 // cuts through.
